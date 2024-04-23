@@ -1,4 +1,4 @@
-# Terms of Service.
+# Terms of Service
 
 **1. Bot Purpose:**
    - The bot is designed to transcribe Twitter messages from users that the Discord user is following onto Discord.
