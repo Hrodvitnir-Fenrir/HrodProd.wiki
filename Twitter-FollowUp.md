@@ -1,4 +1,4 @@
-# Terms of Service for Twitter FollowUp.
+# Terms of Service.
 
 **1. Bot Purpose:**
    - The bot is designed to transcribe Twitter messages from users that the Discord user is following onto Discord.
@@ -31,7 +31,7 @@
     - For any questions or issues, users can contact support on the Discord server: [support server link](https://discord.gg/rmg2jGHWkf).
 
 
-# Privacy Policy for Twitter FollowUp
+# Privacy Policy
 
 This Privacy Policy outlines how information is collected, used, and managed by Twitter FollowUp. By using the bot, you agree to the terms outlined below.
 
