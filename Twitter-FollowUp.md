@@ -7,7 +7,7 @@
    - Authorized use of the bot is limited to its primary function of transcribing Twitter messages on Discord. Any other use is strictly prohibited.
 
 **3. Costs and Payments:**
-   - Currently, the bot is free. Any potential changes to a "pro" version with associated costs will be communicated to users appropriately.
+   - The bot can be use for free, but a premium version with enhanced features for a monthly subscription fee of $3.99. Payment is managed by Discord through the bot's profile.
 
 **4. Intellectual Property:**
    - The bot's code is private. Users are not allowed to copy, modify, distribute, or sell the bot without express written permission.
