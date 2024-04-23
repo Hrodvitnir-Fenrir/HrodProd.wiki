@@ -1,0 +1,1 @@
+Hello. Here you can read the Terms of Service and the Privacy Policy of the bots
